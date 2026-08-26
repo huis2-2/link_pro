@@ -92,3 +92,5 @@ pytest
 2. Streamlit Community Cloud에서 새 앱을 만들고 entrypoint를 `app.py`로 지정합니다.
 3. Advanced settings의 Secrets에 위 `OPENAI_API_KEY`, `OPENAI_MODEL` 값을 넣습니다.
 4. 배포 후 앱의 `AI 설계 코멘트` 탭에서 단일 해석 결과를 OpenAI로 검토할 수 있습니다.
+
+자세한 배포 절차는 [DEPLOY.md](DEPLOY.md)를 참고하세요.
