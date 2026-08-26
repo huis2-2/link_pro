@@ -1,0 +1,8 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+*.log
+.pytest_cache/
+.last_linkage_input.json
+.streamlit/secrets.toml
