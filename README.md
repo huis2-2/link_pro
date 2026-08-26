@@ -17,7 +17,16 @@ pip install -r requirements.txt
 
 ## OpenAI 키 설정
 
-로컬 실행에서는 `.streamlit/secrets.toml` 파일을 만들고 아래 값을 넣습니다. 이 파일은 Git에 올리지 않습니다.
+로컬 실행에서는 `.env` 또는 `.streamlit/secrets.toml` 파일을 만들고 아래 값을 넣습니다. 이 파일들은 Git에 올리지 않습니다.
+
+`.env` 예시:
+
+```text
+OPENAI_API_KEY=sk-your-openai-api-key
+OPENAI_MODEL=gpt-5-mini
+```
+
+`.streamlit/secrets.toml` 예시:
 
 ```toml
 OPENAI_API_KEY = "sk-your-openai-api-key"
@@ -69,7 +78,7 @@ vout = (dx/dtheta) * omega
 Fout = eta * Tm / (dx/dtheta)
 ```
 
-힘 계산은 `Tm`을 N·mm로 변환하고 `dx/dtheta`를 mm/rad로 사용합니다. `dx/dtheta`가 0에 가까운 구간은 특이점 접근으로 표시하고 이론 힘을 무리하게 큰 값으로 고정하지 않습니다.
+힘 계산은 `Tm`을 N·mm로 변환하고 `dx/dtheta`를 mm/rad로 사용합니다. `dx/dtheta`가 0에 가까운 구간은 특이점 접근으로 표시하고 이론 힘을 무리하게 큰 값으로 고정하지 않습니다. 후반 출력힘 판정은 순간 피크에 덜 흔들리도록 후반 구간의 최소 출력힘을 기준으로 하며, 최대/중앙/최종 출력힘은 별도로 함께 표시합니다.
 
 ## 사용상 주의
 

@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import os
+from pathlib import Path
 from typing import Any
 
 import pandas as pd
@@ -12,7 +13,16 @@ import streamlit as st
 DEFAULT_OPENAI_MODEL = "gpt-5-mini"
 
 
+def _load_local_env() -> None:
+    try:
+        from dotenv import load_dotenv
+    except ImportError:
+        return
+    load_dotenv(Path(__file__).with_name(".env"))
+
+
 def _secret_value(name: str) -> str | None:
+    _load_local_env()
     try:
         value = st.secrets.get(name)
     except Exception:

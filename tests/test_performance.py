@@ -111,3 +111,35 @@ def test_measured_total_stroke_scales_linkage_displacement():
     assert np.isclose(perf.summary["보정 전 총 스트로크 mm"], 60.0)
     assert np.isclose(perf.summary["스트로크 보정계수"], 0.2)
     assert np.allclose(perf.dataframe["cylinder_displacement_mm"], [0.0, 12.0])
+
+
+def test_target_output_force_uses_conservative_final_region_force():
+    kin = KinematicsResult(
+        theta_deg=np.array([0.0, 57.2958, 114.5916, 171.8874]),
+        theta_rad=np.array([0.0, 1.0, 2.0, 3.0]),
+        motor_a=np.zeros((4, 2)),
+        joint_b=np.array([[0.0, 0.0], [10.0, 0.0], [10.1, 0.0], [10.2, 0.0]]),
+        coupler_angle_deg=np.zeros(4),
+        output_angle_deg=np.zeros(4),
+        residual_mm=np.zeros(4),
+        valid=np.array([True, True, True, True]),
+        singular=np.array([False, False, False, False]),
+        branch_jump=np.array([False, False, False, False]),
+        messages=[],
+    )
+    perf = analyze_performance(
+        kin,
+        PerformanceConfig(
+            cylinder_axis_deg=0,
+            motor_speed_deg_s=1,
+            motor_torque_nm=1,
+            efficiency=1.0,
+            target_output_force_n=500,
+            final_region_ratio=1.0,
+        ),
+    )
+
+    assert perf.summary["후반 최대 출력힘 N"] > 500
+    assert perf.summary["후반 최소 출력힘 N"] < 500
+    assert perf.summary["목표 판정"]["후반 출력힘"] is False
+    assert any("스파이크" in message for message in perf.messages)

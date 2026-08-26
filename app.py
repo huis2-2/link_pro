@@ -367,7 +367,7 @@ with tab_input:
     with c1:
         optional_number("목표 초기 평균속도 (mm/s)", None, "target_initial_speed_mm_s")
     with c2:
-        optional_number("목표 후반 출력힘 (N)", 600.0, "target_output_force_n")
+        optional_number("목표 후반 최소 출력힘 (N)", 600.0, "target_output_force_n")
 
     st.subheader("2D 간섭 검사")
     st.caption("링크 중심선, 링크 폭, 최소 여유간격만 사용하는 보수적 검사입니다. 실제 3D 형상 검토를 대체하지 않습니다.")
@@ -423,7 +423,8 @@ with tab_single:
                 else f"{summary.get('유압 작동 개시 도달시간 s'):.4f} s",
             ),
             ("초기 평균속도", f"{summary.get('초기 평균속도 mm/s', float('nan')):.3f} mm/s"),
-            ("후반 최대힘", f"{summary.get('후반 최대 출력힘 N', float('nan')):.1f} N"),
+            ("후반 최소힘", f"{summary.get('후반 최소 출력힘 N', float('nan')):.1f} N"),
+            ("최종 힘", f"{summary.get('최종 출력힘 N', float('nan')):.1f} N"),
             ("간섭", "PASS" if interference.summary.get("간섭 없음") else "FAIL"),
             ("전체 목표", "PASS" if summary.get("전체 PASS") else "FAIL"),
         ]

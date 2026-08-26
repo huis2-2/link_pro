@@ -110,6 +110,8 @@ def run_search(
                 "initial_mean_speed_mm_s": summary.get("초기 평균속도 mm/s", np.nan),
                 "initial_max_speed_mm_s": summary.get("초기 최대속도 mm/s", np.nan),
                 "final_min_speed_mm_s": summary.get("후반 최소속도 mm/s", np.nan),
+                "final_min_force_n": summary.get("후반 최소 출력힘 N", np.nan),
+                "final_median_force_n": summary.get("후반 중앙 출력힘 N", np.nan),
                 "final_max_force_n": summary.get("후반 최대 출력힘 N", np.nan),
                 "final_force_n": summary.get("최종 출력힘 N", np.nan),
                 "dx_dtheta_min": summary.get("dx/dtheta 최소 mm/rad", np.nan),
