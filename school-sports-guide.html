@@ -1,23 +1,465 @@
-<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,user-scalable=no"><title>학교 체육시설 안내</title><style>
-*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}body{margin:0;background:#edf2f8;color:#243041;font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif}.app{max-width:1450px;margin:auto;padding:18px}.top{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:12px}.title{background:#1d3f80;color:#fff;padding:13px 22px;border-radius:20px;font-size:22px;font-weight:800}.sub{color:#60708a;font-weight:700}.tabs,.quick{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:14px}.tab,.q{border:1px solid #cad4e4;background:#fff;color:#29457d;border-radius:15px;padding:10px 15px;font-weight:800;cursor:pointer}.tab.on{background:#1d3f80;color:#fff}.layout{display:grid;grid-template-columns:minmax(0,1fr) 380px;gap:18px}.card{background:#fff;border-radius:25px;padding:15px;box-shadow:0 10px 28px #15202c18}.panel{min-height:650px;padding:22px}.floor{display:none}.floor.on{display:block}.map{position:relative;aspect-ratio:16/8.4;border-radius:19px;overflow:hidden;border:8px solid #c98738}.gym{background:repeating-linear-gradient(90deg,#e6b86f 0 38px,#d9a55e 38px 41px)}.stage{position:absolute;inset:0 auto 0 0;width:14%;background:#b97b3f;border-right:7px solid #85532c}.stage:before{content:"";position:absolute;left:6px;top:0;bottom:0;width:16px;background:#9f2030}.stage b{position:absolute;left:28px;top:50%;transform:translateY(-50%);background:#fffffff0;padding:9px 14px;border-radius:14px;font-size:22px;color:#603216}.court{position:absolute;top:29%;height:46%;width:16%;border:4px solid #fff;background:#809e4028}.c1{left:18%}.c2{left:38%}.c3{left:58%}.c4{left:78%}.court:before,.court:after{content:"";position:absolute;left:10%;right:10%;height:3px;background:#fff}.court:before{top:25%}.court:after{bottom:25%}.net{position:absolute;left:0;right:0;top:50%;height:9px;transform:translateY(-50%);background:repeating-linear-gradient(90deg,#244b96 0 10px,#fff 10px 15px)}.court span{position:absolute;left:50%;bottom:6px;transform:translateX(-50%);background:#1d3f80e8;color:#fff;padding:6px 8px;border-radius:999px;font-size:10px;font-weight:800;white-space:nowrap}.hot{position:absolute;border:0;background:transparent;cursor:pointer;z-index:4}.hc1{left:18%;top:29%;width:16%;height:46%}.hc2{left:38%;top:29%;width:16%;height:46%}.hc3{left:58%;top:29%;width:16%;height:46%}.hc4{left:78%;top:29%;width:16%;height:46%}.hs{left:0;top:0;width:14%;height:100%}.hoop{position:absolute;width:54px;height:62px;border:0;background:transparent;cursor:pointer;z-index:5}.hoop i{position:absolute;left:9px;top:2px;width:36px;height:24px;background:#f5f5f5;border:4px solid #8d2a36;border-radius:3px}.hoop i:after{content:"";position:absolute;left:9px;top:22px;width:18px;height:9px;border:4px solid #f0742d;border-radius:50%}.h1{left:25%;top:7%}.h2{left:84%;top:7%}.h3{left:25%;bottom:6%}.h4{left:84%;bottom:6%}.dart{position:absolute;width:38px;height:38px;border:0;border-radius:50%;cursor:pointer;z-index:5;background:radial-gradient(circle,#fff 0 15%,#2d58b0 15% 30%,#eee 30% 45%,#d64343 45% 60%,#fff 60%)}.d1{left:44%;top:7%}.d2{left:55%;top:7%}.d3{left:66%;top:7%}.hint{position:absolute;right:15px;top:13px;background:#1d3f80ed;color:#fff;padding:8px 12px;border-radius:999px;font-size:12px;font-weight:800;z-index:8}.basement{background:#f2f0ec;border-color:#786b7b}.bt{position:absolute;left:20px;top:17px;background:#66556d;color:#fff;padding:9px 13px;border-radius:13px;font-weight:900}.ping{position:absolute;top:28%;height:47%;width:16%;background:#315f8f;border:5px solid #18324f;border-radius:7px;cursor:pointer;z-index:4}.ping:after{content:"";position:absolute;left:0;right:0;top:50%;height:5px;background:#fff}.p1{left:7%}.p2{left:31%}.p3{left:55%}.p4{left:79%}.ping b{position:absolute;left:50%;bottom:7px;transform:translateX(-50%);background:#fff;color:#17324f;padding:5px 9px;border-radius:999px;font-size:11px;white-space:nowrap}.divider{position:absolute;left:27%;top:20%;bottom:14%;width:7px;background:#493d4d;border-radius:6px}.step{position:absolute;left:26.1%;bottom:9%;width:3.4%;height:12%;background:repeating-linear-gradient(135deg,#ffcc4d 0 10px,#222 10px 20px);border:3px solid #b3261e;border-radius:8px}.steplabel{position:absolute;left:29.5%;bottom:10%;background:#b3261e;color:#fff;padding:6px 10px;border-radius:9px;font-size:11px;font-weight:900}.mapbox{width:100%;overflow-x:auto;overflow-y:hidden;-webkit-overflow-scrolling:touch;border-radius:19px}.mapbox::-webkit-scrollbar{height:7px}.mapbox::-webkit-scrollbar-thumb{background:#c8d2e2;border-radius:999px}.scrollnote{display:none;font-size:12px;color:#6b7a90;font-weight:700;margin:8px 2px 0}.quick{margin-top:13px;margin-bottom:0}.badge{display:inline-block;background:#e9f0fb;color:#1d3f80;padding:6px 10px;border-radius:999px;font-size:12px;font-weight:800;margin-bottom:9px}.panel h2{color:#1d3f80;margin:0 0 7px}.desc{line-height:1.6}.rules{background:#f5f8fd;border-radius:15px;padding:12px 14px;line-height:1.55;margin:12px 0}.rules b{display:block;color:#1d3f80;margin-bottom:5px}.section{border-top:1px solid #e6eaf0;padding:13px 0;line-height:1.65}.section b{display:block;color:#1d3f80;margin-bottom:4px}.empty{text-align:center;color:#74839c;padding-top:150px;line-height:1.8;font-size:16px}@media(max-width:1050px){.layout{grid-template-columns:1fr}.panel{min-height:330px}.empty{padding-top:70px}}@media(max-width:650px){.app{padding:9px}.title{font-size:17px;padding:11px 14px}.sub{display:none}.stage b{font-size:16px;left:20px}.court span{font-size:8px;padding:4px 5px}.q,.tab{font-size:12px;padding:9px 10px}.mapbox .map{width:920px;max-width:none}.scrollnote{display:block}}
-</style></head><body><div class="app"><div class="top"><div class="title">🏃 학교 체육시설 안내</div><div class="sub">층을 선택하고 시설을 눌러 정보를 확인하세요.</div></div><div class="tabs"><button class="tab on" data-floor="g">1층 강당</button><button class="tab" data-floor="b">지하 탁구장</button></div><div class="layout"><section class="card">
-<div id="g" class="floor on"><div class="mapbox"><div class="map gym"><div class="stage"><b>무대</b></div>
-<div class="court c1"><div class="net"></div><span>🏸 배드민턴 1</span></div><div class="court c2"><div class="net"></div><span>🏸 배드민턴 2</span></div><div class="court c3"><div class="net"></div><span>🏸 배드민턴 3</span></div><div class="court c4"><div class="net"></div><span>🏸 배드민턴 4</span></div>
-<button class="hot hc1" data-i="bad"></button><button class="hot hc2" data-i="bad"></button><button class="hot hc3" data-i="bad"></button><button class="hot hc4" data-i="bad"></button><button class="hot hs" data-i="stage"></button>
-<button class="hoop h1" data-i="basket"><i></i></button><button class="hoop h2" data-i="basket"><i></i></button><button class="hoop h3" data-i="basket"><i></i></button><button class="hoop h4" data-i="basket"><i></i></button>
-<button class="dart d1" data-i="dart"></button><button class="dart d2" data-i="dart"></button><button class="dart d3" data-i="dart"></button><div class="hint">👆 시설을 눌러보세요</div></div></div><div class="scrollnote">세로 화면에서는 지도를 좌우로 밀어서 보세요.</div>
-<div class="quick"><button class="q" data-i="basket">🏀 농구</button><button class="q" data-i="bad">🏸 배드민턴</button><button class="q" data-i="dart">🎯 다트</button><button class="q" data-i="volley">🏐 배구</button><button class="q" data-i="dodge">🔴 피구</button><button class="q" data-i="stage">🎭 무대</button></div></div>
-<div id="b" class="floor"><div class="mapbox"><div class="map basement"><div class="bt">지하 탁구장</div><button class="ping p1" data-i="ping"><b>탁구대 1</b></button><div class="divider"></div><button class="ping p2" data-i="ping"><b>탁구대 2</b></button><button class="ping p3" data-i="ping"><b>탁구대 3</b></button><button class="ping p4" data-i="ping"><b>탁구대 4</b></button><div class="step"></div><div class="steplabel">⚠ 턱 조심</div><div class="hint">👆 시설을 눌러보세요</div></div></div><div class="scrollnote">세로 화면에서는 지도를 좌우로 밀어서 보세요.</div><div class="quick"><button class="q" data-i="ping">🏓 탁구대</button></div></div>
-</section><aside class="card panel" id="panel"><div class="empty">👆<br><b>시설을 직접 눌러보세요.</b><br>종목 정보와 안전 안내가 표시됩니다.</div></aside></div></div>
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no" />
+<title>학교 체육시설 안내</title>
+<style>
+:root{
+  --navy:#1d3f80; --bg:#edf2f8; --panel:#fff;
+  --wood1:#e6b86f; --wood2:#d9a55e; --shadow:0 10px 28px rgba(21,29,44,.10);
+}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+body{margin:0;background:var(--bg);color:#243041;font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif}
+.app{max-width:1500px;margin:0 auto;padding:20px}
+.topbar{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:12px}
+.title{background:var(--navy);color:#fff;padding:14px 24px;border-radius:22px;font-size:22px;font-weight:800;box-shadow:var(--shadow)}
+.subtitle{color:#5d6c85;font-size:15px;font-weight:700}
+.floor-tabs{display:flex;gap:10px;margin:0 0 14px;flex-wrap:wrap}
+.floor-btn{border:1px solid #cad4e4;background:#fff;color:#29457d;border-radius:16px;padding:11px 18px;font-weight:800;cursor:pointer;box-shadow:0 4px 10px rgba(0,0,0,.04)}
+.floor-btn.active{background:var(--navy);color:#fff;border-color:var(--navy)}
+.layout{display:grid;grid-template-columns:minmax(0,1fr) 390px;gap:18px;align-items:start}
+.left-card,.right-card{background:#fff;border-radius:28px;box-shadow:var(--shadow)}
+.left-card{padding:16px;overflow:hidden}
+.right-card{padding:22px;min-height:720px}
+.floor{display:none}
+.floor.active{display:block}
+.map-scroll{width:100%;overflow-x:auto;overflow-y:hidden;-webkit-overflow-scrolling:touch;border-radius:22px}
+.map-scroll::-webkit-scrollbar{height:8px}
+.map-scroll::-webkit-scrollbar-thumb{background:#c7d1e3;border-radius:999px}
+.scroll-note{font-size:12px;color:#6b7a90;font-weight:700;margin:8px 2px 0}
+.map{position:relative;width:100%;aspect-ratio:16/8.4;border-radius:22px;overflow:hidden;border:8px solid #c98738}
+.gym{background:repeating-linear-gradient(90deg,var(--wood1) 0,var(--wood1) 38px,var(--wood2) 38px,var(--wood2) 41px)}
+.basement{background:#f4f2ee;border-color:#7c6c7f}
+.fitness{background:#f7f8fb;border-color:#8ca1ba}
+
+/* gym */
+.stage{position:absolute;left:0;top:0;bottom:0;width:14%;background:#b97b3f;border-right:7px solid #85532c}
+.stage::before{content:"";position:absolute;left:6px;top:0;bottom:0;width:16px;background:linear-gradient(90deg,#8e1b2a 0 45%,#c52f3f 45% 100%)}
+.stage-label{position:absolute;left:30px;top:50%;transform:translateY(-50%);background:rgba(255,255,255,.92);color:#5b2f13;font-weight:900;font-size:24px;padding:10px 15px;border-radius:16px}
+.court{position:absolute;top:28%;height:47%;width:16%;border:4px solid rgba(255,255,255,.95);background:rgba(140,164,48,.15)}
+.c1{left:18%}.c2{left:38%}.c3{left:58%}.c4{left:78%}
+.court .midline{position:absolute;left:0;right:0;top:50%;height:4px;transform:translateY(-50%);background:#fff}
+.court::before,.court::after{content:"";position:absolute;left:12%;right:12%;height:3px;background:#fff}
+.court::before{top:26%}.court::after{bottom:26%}
+.net{position:absolute;left:0;right:0;top:50%;transform:translateY(-50%);height:10px;background:repeating-linear-gradient(90deg,#20458f 0 11px,#fff 11px 16px);border-radius:4px}
+.label-pill{position:absolute;left:50%;bottom:7px;transform:translateX(-50%);background:rgba(29,63,128,.93);color:#fff;font-size:11px;font-weight:800;padding:7px 10px;border-radius:999px;white-space:nowrap}
+.hoop{position:absolute;width:58px;height:68px;border:none;background:transparent;cursor:pointer;z-index:3}
+.board{position:absolute;left:10px;top:3px;width:38px;height:26px;background:#f4f4f4;border:4px solid #8d2a36;border-radius:3px}
+.rim{position:absolute;left:20px;top:28px;width:21px;height:10px;border:4px solid #f0742d;border-radius:50%}
+.post{position:absolute;left:27px;top:38px;width:6px;height:24px;background:#5e5e5e;border-radius:4px}
+.h1{left:25%;top:8%}.h2{left:84%;top:8%}.h3{left:25%;bottom:6%}.h4{left:84%;bottom:6%}
+.dart{position:absolute;width:40px;height:40px;border:none;border-radius:50%;cursor:pointer;background:radial-gradient(circle at center,#f8f8f8 0 15%,#2d58b0 15% 30%,#f3f3f3 30% 45%,#d64343 45% 60%,#f7f7f7 60% 100%);box-shadow:0 4px 10px rgba(0,0,0,.18);z-index:3}
+.d1{left:44%;top:7%}.d2{left:55%;top:7%}.d3{left:66%;top:7%}
+.dart-line{position:absolute;left:42%;right:27%;top:11%;height:4px;border-top:4px solid #2d58b0;border-radius:999px}
+.hotspot{position:absolute;border:none;background:transparent;cursor:pointer;z-index:4;border-radius:14px}
+.hs-stage{left:0;top:0;width:14%;height:100%}
+.hs-c1{left:18%;top:28%;width:16%;height:47%}.hs-c2{left:38%;top:28%;width:16%;height:47%}.hs-c3{left:58%;top:28%;width:16%;height:47%}.hs-c4{left:78%;top:28%;width:16%;height:47%}
+.hint{position:absolute;right:18px;top:16px;background:rgba(29,63,128,.96);color:#fff;font-size:13px;font-weight:800;padding:9px 14px;border-radius:999px;z-index:5}
+
+/* basement */
+.basement-title{position:absolute;left:22px;top:18px;background:#66556d;color:#fff;padding:10px 14px;border-radius:14px;font-weight:900}
+.ping-table{position:absolute;top:27%;height:50%;width:16%;background:#315f8f;border:5px solid #18324f;border-radius:7px;box-shadow:0 5px 10px rgba(0,0,0,.16);cursor:pointer;z-index:3}
+.ping-table::after{content:"";position:absolute;left:0;right:0;top:50%;height:5px;background:#f7f7f7;transform:translateY(-50%)}
+.pt1{left:7%}.pt2{left:31%}.pt3{left:55%}.pt4{left:79%}
+.table-num{position:absolute;bottom:8px;left:50%;transform:translateX(-50%);background:#fff;color:#18324f;border-radius:999px;padding:5px 10px;font-size:12px;font-weight:900}
+.divider{position:absolute;left:27%;top:20%;bottom:14%;width:7px;background:#3e3442;border-radius:6px}
+.step-zone{position:absolute;left:26.1%;bottom:9%;width:3.4%;height:12%;background:repeating-linear-gradient(135deg,#ffcc4d 0 10px,#222 10px 20px);border:3px solid #b3261e;border-radius:8px;z-index:4}
+.step-label{position:absolute;left:29.5%;bottom:10%;background:#b3261e;color:white;padding:7px 11px;border-radius:10px;font-size:12px;font-weight:900}
+.wall-mark{position:absolute;right:5%;top:6%;width:30%;height:28px;background:repeating-linear-gradient(135deg,transparent 0 14px,#2d58b0 14px 17px,transparent 17px 30px);opacity:.8}
+
+
+/* fitness */
+.fit-title{position:absolute;left:22px;top:18px;background:#4d6f9f;color:#fff;padding:10px 14px;border-radius:14px;font-weight:900}
+.fit-note{position:absolute;left:22px;top:62px;color:#5d6c85;font-size:12px;font-weight:700}
+.fit-zone{position:absolute;border:2px solid #9db0ca;border-radius:18px;background:#ffffffd8;cursor:pointer;box-shadow:0 4px 10px rgba(0,0,0,.06)}
+.fit-zone .fit-label{position:absolute;left:50%;bottom:8px;transform:translateX(-50%);background:#274c87;color:#fff;padding:6px 10px;border-radius:999px;font-size:12px;font-weight:800;white-space:nowrap}
+.fit-zone .fit-title-sm{position:absolute;left:12px;top:10px;font-size:13px;font-weight:900;color:#274c87}
+
+/* 실제 위에서 본 구조에 맞춘 배치 */
+.zone-yoga{left:3%;top:7%;width:27%;height:18%;background:#f5efff}
+.zone-situp{left:36%;top:7%;width:22%;height:18%;background:#fff7df}
+.zone-bike{left:69%;top:9%;width:27%;height:20%;background:#eff9e8}
+.zone-smith{left:4%;top:29%;width:27%;height:28%;background:#eef5ff}
+.zone-multigym{left:35%;top:28%;width:28%;height:38%;background:#eef4ff}
+.zone-tread{left:69%;top:32%;width:27%;height:20%;background:#fff0f2}
+.zone-pullup{left:4%;top:61%;width:27%;height:20%;background:#edf8ec}
+.zone-inversion{left:69%;top:55%;width:27%;height:14%;background:#f5efff}
+.zone-massage{left:69%;top:71%;width:27%;height:13%;background:#eef4ff}
+.zone-golf{left:20%;top:73%;width:44%;height:22%;background:#eef8dd}
+
+/* 요가매트 + 아령 */
+.yoga-mat{position:absolute;width:38px;height:70px;border-radius:12px;top:44px;box-shadow:inset -8px 0 0 rgba(255,255,255,.25)}
+.ym1{left:24px;background:#b78be8}.ym2{left:68px;background:#e2cf45}
+.ym3{left:112px;background:#e69aaa}.ym4{left:156px;background:#59cf72}
+.dumbbell-rack{position:absolute;right:22px;top:46px;width:62px;height:72px;border:5px solid #64748b;border-radius:8px}
+.dumbbell-rack:before,.dumbbell-rack:after{content:"";position:absolute;left:7px;right:7px;height:5px;background:#64748b}
+.dumbbell-rack:before{top:27px}.dumbbell-rack:after{top:55px}
+.db-dot{position:absolute;width:10px;height:10px;background:#334155;border-radius:50%}
+.db-a{right:66px;top:50px}.db-b{right:45px;top:50px}.db-c{right:24px;top:50px}
+.db-d{right:66px;top:78px}.db-e{right:45px;top:78px}.db-f{right:24px;top:78px}
+
+/* 윗몸일으키기 */
+.situp-bench{position:absolute;left:58px;right:58px;top:62px;height:13px;background:#374151;border-radius:10px;transform:rotate(-13deg)}
+.situp-bench:before{content:"";position:absolute;left:6px;top:-20px;width:28px;height:22px;background:#27364b;border-radius:8px}
+.situp-bench:after{content:"";position:absolute;right:8px;top:-8px;width:26px;height:30px;border:5px solid #64748b;border-left:none;border-radius:0 12px 12px 0}
+
+/* bikes */
+.bikes{position:absolute;left:16px;right:16px;top:48px;display:flex;justify-content:space-around}
+.bike-gfx{position:relative;width:36px;height:46px}
+.bike-gfx:before,.bike-gfx:after{content:"";position:absolute;bottom:0;width:14px;height:14px;border:4px solid #5f6e84;border-radius:50%}
+.bike-gfx:before{left:0}.bike-gfx:after{right:0}
+.bike-gfx i{position:absolute;left:13px;bottom:14px;width:22px;height:5px;background:#5f6e84;transform:rotate(-25deg);border-radius:999px}
+.bike-gfx b{position:absolute;left:19px;top:4px;width:8px;height:28px;background:#5f6e84;border-radius:8px}
+
+/* smith */
+.smith-frame{position:absolute;left:46px;right:46px;top:60px;bottom:56px;border:8px solid #69778a;border-bottom:none;border-radius:10px 10px 0 0}
+.smith-bar{position:absolute;left:25px;right:25px;top:102px;height:7px;background:#374151;border-radius:999px}
+.plate{position:absolute;width:20px;height:20px;border-radius:50%}
+.pg1{left:24px;top:92px;background:#39a66f}.pr1{left:24px;top:120px;background:#d84a5c}.pb1{left:24px;top:148px;background:#3e72d9}
+.pg2{right:24px;top:92px;background:#39a66f}.pr2{right:24px;top:120px;background:#d84a5c}.pb2{right:24px;top:148px;background:#3e72d9}
+
+/* multigym */
+.multi-card{position:absolute;left:28px;right:28px;height:46px;border-radius:12px;background:#e6edf9;border:1px solid #c7d4e8;color:#203b67;font-weight:900;font-size:13px;display:flex;align-items:center;padding-left:14px}
+.mc1{top:54px}.mc2{top:112px}.mc3{top:170px}
+.multi-card:before{content:"";width:34px;height:34px;border:4px solid #74839c;border-radius:7px;margin-right:12px}
+.multi-card:after{content:"";position:absolute;left:30px;width:18px;height:5px;background:#203b67;border-radius:999px}
+
+/* treadmills */
+.treads{position:absolute;left:18px;right:18px;top:50px;display:flex;gap:22px;justify-content:center}
+.tread-gfx{width:74px;height:54px;position:relative}
+.tread-gfx:before{content:"";position:absolute;left:10px;right:4px;bottom:10px;height:20px;background:#5e6878;border-radius:6px;transform:skewX(-12deg)}
+.tread-gfx:after{content:"";position:absolute;right:12px;top:5px;width:30px;height:38px;border:7px solid #6b7280;border-bottom:none;border-left:none;border-radius:3px}
+
+/* pullup */
+.pull-frame{position:absolute;left:64px;right:64px;top:60px;bottom:54px;border:7px solid #4b5563;border-top-left-radius:12px;border-top-right-radius:12px;border-bottom:none}
+.pull-bar{position:absolute;left:30px;right:30px;top:48px;height:7px;background:#111827;border-radius:999px}
+.pull-seat{position:absolute;left:74px;right:74px;bottom:60px;height:16px;background:#203b67;border-radius:8px}
+
+/* inversion / massage */
+.inv-bench{position:absolute;left:76px;right:76px;top:48px;height:58px;background:#2f3b4f;border-radius:18px;transform:rotate(-10deg)}
+.inv-bench:after{content:"";position:absolute;left:-18px;right:-18px;bottom:-20px;height:8px;background:#7a8797;border-radius:999px}
+.massage-box{position:absolute;left:80px;right:80px;top:48px;height:46px;background:#f5f6f8;border:4px solid #c8d0da;border-radius:14px}
+.massage-box:before,.massage-box:after{content:"";position:absolute;top:18px;width:8px;height:24px;background:#6b7280;border-radius:8px}
+.massage-box:before{left:12px}.massage-box:after{right:12px}
+
+/* golf */
+.golf-mat{position:absolute;left:106px;right:106px;top:70px;height:50px;background:#75c85e;border-radius:8px}
+.golf-ball{position:absolute;left:50%;top:78px;width:13px;height:13px;background:#fff;border:1px solid #cbd5e1;border-radius:50%}
+.golf-target{position:absolute;right:46px;top:46px;width:58px;height:58px;border:5px solid #4c6c46}
+.golf-target:before{content:"";position:absolute;left:20px;top:20px;width:30px;height:30px;border:6px solid #d74a4a;border-radius:50%}
+
+/* shared */
+
+.quickbar{display:flex;flex-wrap:wrap;gap:12px;margin-top:14px}
+.fitness-small-icons .quick-btn{font-size:13px;padding:9px 12px}
+.quick-btn{border:1px solid #d4dceb;background:#fff;border-radius:16px;padding:10px 14px;font-size:14px;font-weight:800;color:#2a437d;cursor:pointer;box-shadow:0 4px 10px rgba(0,0,0,.04)}
+.badge{display:inline-block;background:#e9f0fb;color:var(--navy);padding:6px 10px;border-radius:999px;font-size:12px;font-weight:800;margin-bottom:10px}
+.panel-title{font-size:24px;font-weight:900;color:var(--navy);margin:0 0 8px}
+.panel-desc{margin:0 0 14px;line-height:1.65;color:#334155}
+.rules{background:#f5f8fd;border-radius:16px;padding:13px 15px;margin:0 0 14px;line-height:1.6;color:#334155}
+.rules strong{display:block;color:#1d3f80;margin-bottom:6px}
+.section{border-top:1px solid #e6eaf0;padding:15px 0;line-height:1.7;color:#334155}
+.section strong{display:block;color:#1d3f80;margin-bottom:5px}
+.empty{text-align:center;color:#74839c;padding-top:150px;line-height:1.8}.empty .emoji{font-size:48px;margin-bottom:8px}
+
+button, .quick-btn, .floor-btn, .ping-table, .fit-zone, .dart, .hoop, .hotspot, .cardio-row{transition:transform .16s ease, filter .16s ease}
+button:hover, .quick-btn:hover, .floor-btn:hover, .ping-table:hover, .fit-zone:hover, .dart:hover, .hoop:hover, .hotspot:hover, .cardio-row:hover,
+button:focus-visible, .quick-btn:focus-visible, .floor-btn:focus-visible, .ping-table:focus-visible, .fit-zone:focus-visible, .dart:focus-visible, .hoop:focus-visible, .hotspot:focus-visible, .cardio-row:focus-visible{
+  transform:scale(1.02);filter:drop-shadow(0 8px 12px rgba(0,0,0,.18));outline:none
+}
+
+@media(max-width:1100px){
+  .layout{grid-template-columns:1fr}
+  .right-card{min-height:unset}
+  .empty{padding-top:70px}
+}
+@media(max-width:700px){
+  .app{padding:10px}
+  .title{font-size:18px;padding:12px 16px}
+  .subtitle{display:none}
+  .stage-label{font-size:18px}
+  .label-pill{font-size:9px;padding:5px 7px}
+  .step-label{font-size:9px}
+  .map-scroll .map{width:980px;max-width:none}
+  .quickbar{gap:8px}
+  .quick-btn,.floor-btn{font-size:12px;padding:9px 10px}
+}
+
+/* v14: 체력단련실 내부 그림만 확실하게 축소 */
+#fitnessFloor .yoga-mat{transform:scale(.72);transform-origin:center top}
+#fitnessFloor .dumbbell-rack{transform:scale(.72);transform-origin:center top}
+#fitnessFloor .db-dot{transform:scale(.72);transform-origin:center}
+#fitnessFloor .situp-bench{transform:rotate(-13deg) scale(.72);transform-origin:center}
+#fitnessFloor .bike-gfx{transform:scale(.72);transform-origin:center top}
+#fitnessFloor .smith-frame{transform:scale(.72);transform-origin:center top}
+#fitnessFloor .smith-bar{transform:scale(.72);transform-origin:center}
+#fitnessFloor .plate{transform:scale(.72);transform-origin:center}
+#fitnessFloor .multi-card{transform:scale(.78);transform-origin:center}
+#fitnessFloor .tread-gfx{transform:scale(.72);transform-origin:center}
+#fitnessFloor .pull-frame{transform:scale(.72);transform-origin:center top}
+#fitnessFloor .pull-bar{transform:scale(.72);transform-origin:center}
+#fitnessFloor .pull-seat{transform:scale(.72);transform-origin:center}
+#fitnessFloor .inv-bench{transform:rotate(-10deg) scale(.72);transform-origin:center}
+#fitnessFloor .massage-box{transform:scale(.72);transform-origin:center}
+#fitnessFloor .golf-mat{transform:scale(.72);transform-origin:center}
+#fitnessFloor .golf-ball{transform:scale(.72);transform-origin:center}
+#fitnessFloor .golf-target{transform:scale(.72);transform-origin:center}
+
+/* 그림 축소 후 중앙 정렬 보정 */
+#fitnessFloor .zone-yoga .yoga-mat{top:48px}
+#fitnessFloor .zone-yoga .dumbbell-rack{top:52px}
+#fitnessFloor .zone-situp .situp-bench{top:68px}
+#fitnessFloor .zone-bike .bikes{top:56px}
+#fitnessFloor .zone-smith .smith-frame{top:66px}
+#fitnessFloor .zone-smith .smith-bar{top:108px}
+#fitnessFloor .zone-multigym .mc1{top:58px}
+#fitnessFloor .zone-multigym .mc2{top:116px}
+#fitnessFloor .zone-multigym .mc3{top:174px}
+#fitnessFloor .zone-tread .treads{top:58px}
+#fitnessFloor .zone-pullup .pull-frame{top:65px}
+#fitnessFloor .zone-inversion .inv-bench{top:54px}
+#fitnessFloor .zone-massage .massage-box{top:52px}
+#fitnessFloor .zone-golf .golf-mat{top:76px}
+#fitnessFloor .zone-golf .golf-ball{top:86px}
+#fitnessFloor .zone-golf .golf-target{top:54px}
+
+</style>
+</head>
+<body>
+<div class="app">
+  <div class="topbar">
+    <div class="title">🏃 학교 체육시설 안내</div>
+    <div class="subtitle">층을 선택하고 시설을 눌러 정보를 확인하세요.</div>
+  </div>
+
+  <div class="floor-tabs">
+    <button class="floor-btn active" data-floor="gym">1층 강당</button>
+    <button class="floor-btn" data-floor="basement">지하 탁구장</button>
+    <button class="floor-btn" data-floor="fitness">체력단련실</button>
+  </div>
+
+  <div class="layout">
+    <section class="left-card">
+      <div id="gymFloor" class="floor active">
+        <div class="map-scroll">
+          <div class="map gym">
+            <div class="stage"><div class="stage-label">무대</div></div>
+            <div class="dart-line"></div>
+            <button class="dart d1" data-item="dart"></button>
+            <button class="dart d2" data-item="dart"></button>
+            <button class="dart d3" data-item="dart"></button>
+
+            <div class="court c1"><div class="midline"></div><div class="net"></div><div class="label-pill">🏸 배드민턴 1</div></div>
+            <div class="court c2"><div class="midline"></div><div class="net"></div><div class="label-pill">🏸 배드민턴 2</div></div>
+            <div class="court c3"><div class="midline"></div><div class="net"></div><div class="label-pill">🏸 배드민턴 3</div></div>
+            <div class="court c4"><div class="midline"></div><div class="net"></div><div class="label-pill">🏸 배드민턴 4</div></div>
+
+            <button class="hoop h1" data-item="hoop"><span class="board"></span><span class="rim"></span><span class="post"></span></button>
+            <button class="hoop h2" data-item="hoop"><span class="board"></span><span class="rim"></span><span class="post"></span></button>
+            <button class="hoop h3" data-item="hoop"><span class="board"></span><span class="rim"></span><span class="post"></span></button>
+            <button class="hoop h4" data-item="hoop"><span class="board"></span><span class="rim"></span><span class="post"></span></button>
+
+            <button class="hotspot hs-stage" data-item="stage"></button>
+            <button class="hotspot hs-c1" data-item="badminton"></button>
+            <button class="hotspot hs-c2" data-item="badminton"></button>
+            <button class="hotspot hs-c3" data-item="badminton"></button>
+            <button class="hotspot hs-c4" data-item="badminton"></button>
+            <div class="hint">👆 시설을 눌러보세요</div>
+          </div>
+        </div>
+        <div class="scroll-note">세로 화면에서는 지도를 좌우로 밀어서 보세요.</div>
+        <div class="quickbar">
+          <button class="quick-btn" data-item="hoop">🏀 농구</button>
+          <button class="quick-btn" data-item="badminton">🏸 배드민턴</button>
+          <button class="quick-btn" data-item="dart">🎯 다트</button>
+          <button class="quick-btn" data-item="volleyball">🏐 배구</button>
+          <button class="quick-btn" data-item="dodgeball">🔴 피구</button>
+          <button class="quick-btn" data-item="stage">🎭 무대</button>
+        </div>
+      </div>
+
+      <div id="basementFloor" class="floor">
+        <div class="map-scroll">
+          <div class="map basement">
+            <div class="basement-title">지하 탁구장</div>
+            <div class="wall-mark"></div>
+            <button class="ping-table pt1" data-item="pingpong"><span class="table-num">탁구대 1</span></button>
+            <div class="divider"></div>
+            <button class="ping-table pt2" data-item="pingpong"><span class="table-num">탁구대 2</span></button>
+            <button class="ping-table pt3" data-item="pingpong"><span class="table-num">탁구대 3</span></button>
+            <button class="ping-table pt4" data-item="pingpong"><span class="table-num">탁구대 4</span></button>
+            <div class="step-zone"></div>
+            <div class="step-label">⚠ 턱 조심</div>
+            <div class="hint">👆 시설을 눌러보세요</div>
+          </div>
+        </div>
+        <div class="scroll-note">세로 화면에서는 지도를 좌우로 밀어서 보세요.</div>
+        <div class="quickbar">
+          <button class="quick-btn" data-item="pingpong">🏓 탁구대</button>
+        </div>
+      </div>
+
+
+      <div id="fitnessFloor" class="floor fitness-small-icons">
+        <div class="map-scroll">
+          <div class="map fitness">
+            <div class="fit-title">체력단련실</div>
+            <div class="fit-note">위에서 본 실제 배치 기준</div>
+
+            <button class="fit-zone zone-yoga" data-item="dumbbell">
+              <div class="fit-title-sm">요가매트 · 아령</div>
+              <div class="yoga-mat ym1"></div><div class="yoga-mat ym2"></div><div class="yoga-mat ym3"></div><div class="yoga-mat ym4"></div>
+              <div class="dumbbell-rack"></div>
+              <div class="db-dot db-a"></div><div class="db-dot db-b"></div><div class="db-dot db-c"></div>
+              <div class="db-dot db-d"></div><div class="db-dot db-e"></div><div class="db-dot db-f"></div>
+              <div class="fit-label">요가매트 · 아령</div>
+            </button>
+
+            <button class="fit-zone zone-situp" data-item="situp">
+              <div class="fit-title-sm">윗몸일으키기 기구</div>
+              <div class="situp-bench"></div>
+              <div class="fit-label">윗몸일으키기</div>
+            </button>
+
+            <button class="fit-zone zone-bike" data-item="bike">
+              <div class="fit-title-sm">실내 자전거 (4대)</div>
+              <div class="bikes">
+                <div class="bike-gfx"><i></i><b></b></div>
+                <div class="bike-gfx"><i></i><b></b></div>
+                <div class="bike-gfx"><i></i><b></b></div>
+                <div class="bike-gfx"><i></i><b></b></div>
+              </div>
+              <div class="fit-label">실내 자전거</div>
+            </button>
+
+            <button class="fit-zone zone-smith" data-item="smith">
+              <div class="fit-title-sm">Smith Machine</div>
+              <div class="smith-frame"></div><div class="smith-bar"></div>
+              <div class="plate pg1"></div><div class="plate pr1"></div><div class="plate pb1"></div>
+              <div class="plate pg2"></div><div class="plate pr2"></div><div class="plate pb2"></div>
+              <div class="fit-label">스미스 머신</div>
+            </button>
+
+            <button class="fit-zone zone-multigym" data-item="multigym">
+              <div class="fit-title-sm">멀티짐</div>
+              <div class="multi-card mc1">Seated Row</div>
+              <div class="multi-card mc2">Seated Leg Press</div>
+              <div class="multi-card mc3">Butter Fly</div>
+              <div class="fit-label">멀티짐</div>
+            </button>
+
+            <button class="fit-zone zone-tread" data-item="treadmill">
+              <div class="fit-title-sm">러닝 머신 (2대)</div>
+              <div class="treads"><div class="tread-gfx"></div><div class="tread-gfx"></div></div>
+              <div class="fit-label">러닝 머신</div>
+            </button>
+
+            <button class="fit-zone zone-pullup" data-item="pullup">
+              <div class="fit-title-sm">치닝·딥스 스테이션</div>
+              <div class="pull-frame"></div><div class="pull-bar"></div><div class="pull-seat"></div>
+              <div class="fit-label">치닝·딥스</div>
+            </button>
+
+            <button class="fit-zone zone-inversion" data-item="inversion">
+              <div class="fit-title-sm">전동 거꾸리</div>
+              <div class="inv-bench"></div>
+              <div class="fit-label">전동 거꾸리</div>
+            </button>
+
+            <button class="fit-zone zone-massage" data-item="massage">
+              <div class="fit-title-sm">벨트 마사지기</div>
+              <div class="massage-box"></div>
+              <div class="fit-label">벨트 마사지기</div>
+            </button>
+
+            <button class="fit-zone zone-golf" data-item="golf">
+              <div class="fit-title-sm">개인 골프 연습장</div>
+              <div class="golf-mat"></div><div class="golf-ball"></div><div class="golf-target"></div>
+              <div class="fit-label">개인 골프 연습장</div>
+            </button>
+
+            <div class="hint">👆 시설을 눌러보세요</div>
+          </div>
+        </div>
+        <div class="scroll-note">세로 화면에서는 지도를 좌우로 밀어서 보세요.</div>
+        <div class="quickbar">
+          <button class="quick-btn" data-item="dumbbell">🧘 요가매트·아령</button>
+          <button class="quick-btn" data-item="situp">🧍 윗몸일으키기</button>
+          <button class="quick-btn" data-item="smith">🏋️ 스미스 머신</button>
+          <button class="quick-btn" data-item="multigym">🧩 멀티짐</button>
+          <button class="quick-btn" data-item="pullup">💪 치닝·딥스</button>
+          <button class="quick-btn" data-item="bike">🚲 실내 자전거</button>
+          <button class="quick-btn" data-item="treadmill">🏃 러닝 머신</button>
+          <button class="quick-btn" data-item="inversion">↕️ 전동 거꾸리</button>
+          <button class="quick-btn" data-item="massage">〰️ 벨트 마사지기</button>
+          <button class="quick-btn" data-item="golf">⛳ 개인 골프 연습장</button>
+        </div>
+      </div>
+
+    </section>
+
+    <aside class="right-card" id="panel">
+      <div class="empty">
+        <div class="emoji">👆</div>
+        <strong>시설을 직접 눌러보세요.</strong><br>
+        오른쪽에 종목 정보와 안전 안내가 표시됩니다.
+      </div>
+    </aside>
+  </div>
+</div>
+
 <script>
-const D={
-basket:{t:"🏀 농구",d:"농구대와 코트를 이용해 득점을 겨루는 팀 스포츠입니다.",r:["한 팀은 5명이 코트에서 경기하며 상대 골대에 공을 넣어 득점합니다.","일반적인 필드골은 2점, 3점 라인 밖의 슛은 3점입니다.","공을 들고 이동할 때는 드리블해야 하며 종료 시 점수가 높은 팀이 승리합니다."],u:"농구 경기 및 슛 연습, 체육 수업",c:"골대에 매달리거나 골대 바로 아래에서 장난치지 않습니다.",k:"골대 고정 상태와 주변 안전거리, 바닥의 방해물을 확인합니다."},
-bad:{t:"🏸 배드민턴",d:"라켓으로 셔틀콕을 주고받으며 득점을 겨루는 네트형 스포츠입니다.",r:["단식은 1대1, 복식은 2대2로 진행합니다.","한 게임은 보통 21점 랠리포인트제로 진행하며 3게임 중 2게임을 먼저 이기면 승리합니다.","셔틀콕이 코트 밖으로 나가거나 네트를 넘지 못하면 상대에게 점수가 주어집니다."],u:"배드민턴 경기 및 연습",c:"네트 지지대와 다른 코트 이용자에게 부딪히지 않도록 주의합니다.",k:"코트 선이 잘 보이는지, 바닥에 미끄럽거나 걸릴 부분이 없는지 확인합니다."},
-dart:{t:"🎯 다트",d:"일정한 거리에서 다트를 던져 표적의 점수를 겨루는 종목입니다.",r:["정해진 투척선 뒤에서 다트를 던지며 한 차례에 보통 3개를 사용합니다.","다트가 꽂힌 위치에 따라 점수를 계산합니다.","투척 중에는 앞쪽으로 이동하지 않고 모든 다트를 던진 뒤 회수합니다."],u:"다트 게임 및 체육활동",c:"던지는 방향 앞에 사람이 없는지 확인합니다.",k:"다트판 고정 상태와 투척선, 주변 안전 공간을 확인합니다."},
-volley:{t:"🏐 배구",d:"네트를 사이에 두고 공을 주고받으며 득점을 겨루는 팀 스포츠입니다.",r:["한 팀은 보통 6명이 경기하며 공을 상대 코트에 떨어뜨리면 득점합니다.","한 팀은 공을 최대 3번까지 터치한 뒤 상대 코트로 넘겨야 합니다.","보통 25점 랠리포인트제로 세트를 진행하며 정해진 세트를 먼저 이긴 팀이 승리합니다."],u:"배구 경기 및 체육 수업",c:"네트 지지대와 다른 학생의 이동 동선을 확인하고 충돌하지 않도록 주의합니다.",k:"네트와 지지대가 안정적으로 설치되어 있는지, 바닥 상태를 확인합니다."},
-dodge:{t:"🔴 피구",d:"공을 던져 상대 선수를 맞히고 우리 팀 선수를 지키며 진행하는 팀 경기입니다.",r:["두 팀으로 나누어 정해진 코트 안에서 경기를 진행합니다.","상대가 던진 공에 맞으면 정해진 규칙에 따라 아웃되거나 외야로 이동합니다.","경기 종료 시 코트 안에 더 많은 선수가 남아 있거나 상대 팀을 모두 아웃시키면 승리합니다."],u:"피구 경기 및 체육 수업",c:"얼굴을 향해 강하게 던지지 않고 주변 학생과의 거리를 확인합니다.",k:"코트 안 장애물과 사용 공, 바닥 상태를 확인합니다."},
-stage:{t:"🎭 무대",d:"학교 행사와 발표, 체육수업 보조 공간으로 사용하는 강당 앞쪽 공간입니다.",r:[],u:"학교 행사, 발표 및 수업 보조",c:"무대 가장자리에서 뛰거나 장난치지 않습니다.",k:"무대 주변 단차와 바닥 상태를 확인합니다."},
-ping:{t:"🏓 탁구",d:"탁구대 위에서 작은 공을 라켓으로 주고받으며 득점을 겨루는 종목입니다.",r:["단식은 1대1, 복식은 2대2로 진행합니다.","한 게임은 11점제로 진행하며 10대10이 되면 2점 차가 날 때까지 계속합니다.","서브는 2점마다 교대하며 정해진 수의 게임을 먼저 이기면 승리합니다."],u:"탁구 경기 및 연습",c:"탁구대 사이를 뛰어다니지 않고 다른 경기자의 스윙 범위에 들어가지 않습니다.",k:"탁구대와 네트 고정 상태, 바닥의 공이나 장애물을 확인합니다."}};
-function show(k){const d=D[k],r=d.r.length?'<div class="rules"><b>📌 경기 규칙·운영 방식</b>'+d.r.map(x=>'• '+x+'<br>').join('')+'</div>':'';panel.innerHTML='<span class="badge">체육 종목 안내</span><h2>'+d.t+'</h2><p class="desc">'+d.d+'</p>'+r+'<div class="section"><b>🎯 용도</b>'+d.u+'</div><div class="section"><b>⚠️ 사용 시 주의사항</b>'+d.c+'</div><div class="section"><b>✅ 사용 전 확인</b>'+d.k+'</div>'}
-document.querySelectorAll('[data-i]').forEach(e=>{e.onclick=()=>show(e.dataset.i);e.ontouchend=x=>{x.preventDefault();show(e.dataset.i)}});document.querySelectorAll('.tab').forEach(t=>t.onclick=()=>{document.querySelectorAll('.tab,.floor').forEach(x=>x.classList.remove('on'));t.classList.add('on');document.getElementById(t.dataset.floor).classList.add('on');panel.innerHTML='<div class="empty">👆<br><b>시설을 직접 눌러보세요.</b><br>종목 정보와 안전 안내가 표시됩니다.</div>'})
-</script></body></html>
+const info = {
+  hoop:{badge:"체육 종목 안내",title:"🏀 농구",desc:"농구대와 코트를 이용해 득점을 겨루는 팀 스포츠입니다.",rules:["한 팀은 5명이 코트에서 경기하며 상대 골대에 공을 넣어 득점합니다.","일반적인 필드골은 2점, 3점 라인 밖의 슛은 3점입니다.","공을 들고 이동할 때는 드리블해야 하며 경기 종료 시 점수가 높은 팀이 승리합니다."],use:"농구 경기 및 슛 연습, 체육 수업",caution:"골대에 매달리거나 골대 바로 아래에서 장난치지 않습니다.",check:"골대 고정 상태와 주변 안전거리, 바닥의 방해물을 확인합니다."},
+  badminton:{badge:"체육 종목 안내",title:"🏸 배드민턴",desc:"라켓으로 셔틀콕을 주고받으며 득점을 겨루는 네트형 스포츠입니다.",rules:["단식은 1대1, 복식은 2대2로 진행합니다.","한 게임은 보통 21점 랠리포인트제로 진행하고 3게임 중 2게임을 먼저 이기면 승리합니다.","셔틀콕이 코트 밖으로 나가거나 네트를 넘지 못하면 상대에게 점수가 주어집니다."],use:"배드민턴 경기 및 연습",caution:"네트 지지대와 다른 코트 이용자에게 부딪히지 않도록 주의합니다.",check:"코트 선이 잘 보이는지, 바닥에 미끄럽거나 걸릴 부분이 없는지 확인합니다."},
+  dart:{badge:"체육 종목 안내",title:"🎯 다트",desc:"일정한 거리에서 다트를 던져 표적의 점수를 겨루는 종목입니다.",rules:["정해진 투척선 뒤에서 다트를 던지며 한 차례에 보통 3개를 사용합니다.","다트가 꽂힌 위치에 따라 점수를 계산합니다.","투척 중에는 앞쪽으로 이동하지 않고 모든 다트를 던진 뒤 회수합니다."],use:"다트 게임 및 체육활동",caution:"던지는 방향 앞에 사람이 없는지 확인합니다.",check:"다트판 고정 상태와 투척선, 주변 안전 공간을 확인합니다."},
+  volleyball:{badge:"체육 종목 안내",title:"🏐 배구",desc:"네트를 사이에 두고 공을 주고받으며 득점을 겨루는 팀 스포츠입니다.",rules:["한 팀은 보통 6명이 경기하며 공을 상대 코트에 떨어뜨리면 득점합니다.","한 팀은 공을 최대 3번까지 터치한 뒤 상대 코트로 넘겨야 합니다.","보통 25점 랠리포인트제로 세트를 진행하며 정해진 세트를 먼저 이긴 팀이 승리합니다."],use:"배구 경기 및 체육 수업",caution:"네트 지지대와 다른 학생의 이동 동선을 확인하고 충돌하지 않도록 주의합니다.",check:"네트와 지지대가 안정적으로 설치되어 있는지, 바닥 상태를 확인합니다."},
+  dodgeball:{badge:"체육 종목 안내",title:"🔴 피구",desc:"공을 던져 상대 선수를 맞히고 우리 팀 선수를 지키며 진행하는 팀 경기입니다.",rules:["두 팀으로 나누어 정해진 코트 안에서 경기를 진행합니다.","상대가 던진 공에 맞으면 정해진 규칙에 따라 아웃되거나 외야로 이동합니다.","경기 종료 시 코트 안에 더 많은 선수가 남아 있거나 상대 팀을 모두 아웃시키면 승리합니다."],use:"피구 경기 및 체육 수업",caution:"얼굴을 향해 강하게 던지지 않고 주변 학생과의 거리를 확인합니다.",check:"코트 안 장애물과 사용 공, 바닥 상태를 확인합니다."},
+  stage:{badge:"시설 안내",title:"🎭 무대",desc:"학교 행사와 발표, 체육수업 보조 공간으로 사용하는 강당 앞쪽 공간입니다.",rules:[],use:"학교 행사, 발표 및 수업 보조",caution:"무대 가장자리에서 뛰거나 장난치지 않습니다.",check:"무대 주변 단차와 바닥 상태를 확인합니다."},
+  pingpong:{badge:"체육 종목 안내",title:"🏓 탁구",desc:"탁구대 위에서 작은 공을 라켓으로 주고받으며 득점을 겨루는 종목입니다.",rules:["단식은 1대1, 복식은 2대2로 진행합니다.","한 게임은 11점제로 진행하며 10대10이 되면 2점 차가 날 때까지 계속합니다.","서브는 2점마다 교대하며 정해진 수의 게임을 먼저 이기면 승리합니다."],use:"탁구 경기 및 연습",caution:"탁구대 사이를 뛰어다니지 않고 다른 경기자의 스윙 범위에 들어가지 않습니다.",check:"탁구대와 네트 고정 상태, 바닥의 공이나 장애물을 확인합니다."},
+  dumbbell:{badge:"체력단련실 안내",title:"🧘 요가매트 · 아령",desc:"스트레칭과 맨몸 운동을 위한 요가매트, 그리고 여러 무게의 아령을 사용할 수 있는 구역입니다.",rules:["요가매트는 바닥에 완전히 펼친 뒤 스트레칭, 플랭크, 코어 운동 등에 사용합니다.","아령은 처음에는 가벼운 무게를 선택하고 자세가 안정되면 조금씩 무게를 높입니다.","아령 운동은 컬, 숄더 프레스, 런지 등 팔·어깨·하체의 다양한 근력 운동에 활용할 수 있습니다.","운동 중에는 아령을 던지거나 바닥에 떨어뜨리지 않습니다.","사용 후에는 매트를 말아 정리하고 아령도 무게별 원래 위치에 놓습니다."],use:"스트레칭·코어 운동 / 팔·어깨·가슴·하체의 기초 근력 운동",caution:"본인에게 너무 무거운 아령을 사용하지 말고, 팔을 펼치거나 아령을 움직일 때 주변 사람과 충분한 거리를 둡니다.",check:"매트가 찢어지거나 젖어 있지 않은지, 아령 손잡이가 미끄럽지 않은지 확인합니다."},
+  situp:{badge:"체력단련실 안내",title:"🧍 윗몸일으키기 기구",desc:"발을 고정하고 상체를 올렸다 내리며 복근과 코어를 단련하는 기구입니다.",rules:["벤치에 앉거나 누운 뒤 발목을 롤러 사이에 안정적으로 고정합니다.","등과 허리를 패드에 대고 시작 자세를 잡습니다.","복부에 힘을 주어 상체를 천천히 일으킨 뒤, 힘을 유지하면서 다시 내려갑니다.","목을 손으로 강하게 당기거나 반동으로 올라오지 않습니다.","처음에는 적은 횟수로 시작하고 자세가 흐트러지면 휴식합니다."],use:"복직근을 중심으로 한 복근·코어 근력 운동",caution:"허리가 불편하거나 통증이 느껴지면 즉시 중단하고, 상체를 너무 빠르게 뒤로 젖히지 않습니다.",check:"발목 고정 롤러와 벤치가 흔들리지 않는지, 주변에 부딪힐 물건이 없는지 확인합니다."},
+  smith:{badge:"체력단련실 안내",title:"🏋️ 스미스 머신",desc:"바벨이 세로 레일을 따라 움직이도록 고정된 웨이트 기구로, 일반 바벨보다 이동 경로가 일정합니다.",rules:["운동 전 바벨 높이와 안전 걸쇠 위치를 자신의 키와 운동 동작에 맞게 조절합니다.","스쿼트는 바벨을 어깨에 안정적으로 올리고 무릎과 발끝 방향을 맞춘 채 앉았다 일어납니다.","벤치프레스는 벤치를 바 아래에 맞추고 가슴 쪽으로 천천히 내렸다가 밀어 올립니다.","중량 원판은 반드시 좌우에 같은 무게가 되도록 장착합니다.","세트가 끝나면 바벨을 안전 걸쇠에 확실히 고정한 뒤 원판을 정리합니다."],use:"스쿼트·벤치프레스·숄더프레스 등 하체·가슴·어깨 근력 운동",caution:"처음부터 무거운 중량을 사용하지 말고, 바벨이 걸쇠에 완전히 고정됐는지 확인한 뒤 손을 놓습니다.",check:"바벨과 안전 걸쇠, 중량 원판의 좌우 균형, 벤치의 위치와 주변 안전 공간을 확인합니다."},
+  multigym:{badge:"체력단련실 안내",title:"🧩 멀티짐",desc:"한 기구에서 여러 운동을 할 수 있는 복합 근력 운동기구입니다. 체력단련실의 안내판 기준으로 Seated Row, Seated Leg Press, Butterfly 기능을 사용할 수 있습니다.",rules:["① Seated Row — 좌석에 앉아 가슴을 펴고 손잡이를 잡습니다. 팔만 당기기보다 어깨뼈를 뒤로 모은다는 느낌으로 손잡이를 몸쪽으로 당겼다가 천천히 되돌립니다. 주로 등과 팔 근육을 사용합니다.","② Seated Leg Press — 등과 엉덩이를 등받이에 붙이고 양발을 발판에 올립니다. 무릎이 완전히 펴질 정도로 잠그지 않으면서 발판을 밀고 천천히 원위치합니다. 허벅지와 엉덩이 근육을 주로 사용합니다.","③ Butterfly — 등을 등받이에 붙이고 양쪽 패드 또는 손잡이를 잡습니다. 팔꿈치 각도를 유지하며 양팔을 가슴 앞쪽으로 모았다가 천천히 벌립니다. 가슴 근육을 주로 사용합니다.","운동 전 좌석 위치와 무게를 자신의 체형과 체력에 맞게 조절합니다.","무게추가 완전히 내려오기 전에 손잡이를 놓지 말고, 모든 동작은 반동 없이 천천히 실시합니다."],use:"Seated Row: 등·팔 / Seated Leg Press: 허벅지·엉덩이 / Butterfly: 가슴·어깨 앞쪽",caution:"처음에는 낮은 무게로 자세를 익히고, 손이나 발을 무게추와 움직이는 연결 부위 가까이에 두지 않습니다.",check:"선택 핀이 무게추에 끝까지 꽂혔는지, 좌석과 등받이가 고정됐는지, 케이블과 손잡이에 이상이 없는지 확인합니다."},
+  pullup:{badge:"체력단련실 안내",title:"💪 치닝·딥스 스테이션",desc:"체중을 이용해 턱걸이와 딥스 운동을 할 수 있는 기구입니다.",rules:["턱걸이: 상단 바를 양손으로 잡고 몸의 흔들림을 줄인 뒤 가슴을 바 쪽으로 끌어올렸다 천천히 내려옵니다.","딥스: 양쪽 손잡이를 잡고 팔로 몸을 지지한 뒤 팔꿈치를 굽혀 몸을 내리고 다시 밀어 올립니다.","무릎을 들어 올리는 동작을 할 수 있는 구조라면 복근 운동에도 활용할 수 있습니다.","반동을 이용해 몸을 흔들기보다 가능한 범위에서 천천히 동작합니다.","운동이 어렵다면 적은 횟수부터 시작합니다."],use:"턱걸이: 등·이두근 / 딥스: 가슴·삼두근·어깨 / 무릎 올리기: 복근",caution:"손이 미끄러지지 않도록 하고, 높은 위치에서 갑자기 뛰어내리지 않습니다.",check:"상단 바와 손잡이가 흔들리지 않는지, 발 디딤 부분과 바닥 상태를 확인합니다."},
+  bike:{badge:"체력단련실 안내",title:"🚲 실내 자전거",desc:"앉아서 페달을 밟으며 심폐지구력과 하체 지구력을 기르는 유산소 기구로, 체력단련실에는 4대가 배치되어 있습니다.",rules:["안장에 앉았을 때 페달이 가장 아래에 있을 때 무릎이 약간 굽혀지는 정도로 높이를 맞춥니다.","발을 페달 중앙에 안정적으로 올리고 허리를 지나치게 굽히지 않습니다.","처음 3~5분은 낮은 강도로 몸을 풀고 이후 속도나 저항을 조금씩 높입니다.","운동 중에는 일정한 속도로 페달을 밟고 무리하게 저항을 높이지 않습니다.","마지막에는 저항과 속도를 낮춰 천천히 마무리합니다."],use:"심폐지구력 향상, 허벅지·종아리 등 하체 지구력 운동",caution:"페달이 움직이는 동안 발을 갑자기 빼지 말고, 어지럽거나 숨이 지나치게 차면 즉시 강도를 낮춥니다.",check:"안장 고정 상태, 페달과 발 고정 부분, 저항 조절 장치가 정상인지 확인합니다."},
+  treadmill:{badge:"체력단련실 안내",title:"🏃 러닝 머신",desc:"움직이는 벨트 위에서 걷기와 달리기를 할 수 있는 유산소 운동기구로, 체력단련실에는 2대가 배치되어 있습니다.",rules:["정지된 상태에서 발을 양옆 발판에 올리고 전원을 켭니다.","낮은 속도로 시작한 뒤 벨트가 움직이면 중심을 잡고 걷기 시작합니다.","몸이 적응한 뒤 속도를 조금씩 높이고 시선은 앞쪽을 향합니다.","운동 중 휴대전화 사용이나 옆 사람과 장난은 피합니다.","종료할 때는 속도를 천천히 낮춰 걷는 속도가 된 뒤 완전히 정지하고 내려옵니다."],use:"걷기·달리기, 심폐지구력 및 하체 지구력 운동",caution:"처음부터 높은 속도로 설정하지 않고, 뛰는 동안 벨트에서 옆이나 뒤로 이동하지 않습니다.",check:"벨트에 이물질이 없는지, 전원과 비상정지 장치, 주변 통행 공간을 확인합니다."},
+  inversion:{badge:"체력단련실 안내",title:"↕️ 전동 거꾸리",desc:"등받이에 몸을 고정한 뒤 기울기를 조절해 몸의 방향을 바꾸며 스트레칭하는 보조 기구입니다.",rules:["등받이에 등을 밀착시키고 발목 고정 장치를 단단히 맞춥니다.","처음에는 작은 각도로 천천히 기울여 몸이 적응하는지 확인합니다.","기울인 상태에서 몸에 힘을 빼고 짧은 시간 동안 유지합니다.","원래 자세로 돌아올 때도 갑자기 세우지 말고 천천히 복귀합니다.","처음 사용하는 학생은 주변에 다른 사람이 있을 때 사용하는 것이 좋습니다."],use:"허리·등 주변의 가벼운 스트레칭과 운동 후 이완 보조",caution:"어지럼증이나 불편감이 느껴지면 즉시 원래 자세로 돌아오며, 무리한 각도나 장시간 사용은 피합니다.",check:"발목 고정 장치, 등받이, 전원 및 조작 장치가 정상적으로 작동하는지 확인합니다."},
+  massage:{badge:"체력단련실 안내",title:"〰️ 벨트 마사지기",desc:"진동하는 벨트를 몸에 가볍게 접촉시켜 운동 전후 이완에 보조적으로 사용하는 기구입니다.",rules:["발판 위에 안정적으로 선 뒤 사용할 벨트를 선택합니다.","벨트를 허리, 엉덩이, 허벅지 등 원하는 부위에 가볍게 댑니다.","낮은 강도로 시작해 불편하지 않은 범위에서 조절합니다.","한 부위에 오래 사용하기보다 짧게 사용하고 부위를 바꿉니다.","사용 후에는 전원을 끄고 벨트가 정리되어 있는지 확인합니다."],use:"운동 전후 근육 이완을 위한 보조적 사용",caution:"벨트를 목이나 관절에 강하게 대지 않고, 통증이나 불편감이 생기면 즉시 중단합니다.",check:"벨트가 찢어지거나 꼬이지 않았는지, 전원과 조작부가 정상인지 확인합니다."},
+  golf:{badge:"체력단련실 안내",title:"⛳ 개인 골프 연습장",desc:"실내에서 골프 스윙 자세와 타격을 개인적으로 연습할 수 있도록 타석과 타깃망이 마련된 공간입니다.",rules:["타석에 공을 올리기 전에 주변에 다른 사람이 없는지 확인합니다.","발을 어깨너비 정도로 두고 공과의 거리를 맞춘 뒤 준비 자세를 잡습니다.","정해진 방향의 타깃망을 향해서만 스윙하고 타격합니다.","다른 학생이 연습 중일 때는 스윙 범위 안으로 들어가지 않습니다.","사용한 공과 골프 용품은 연습 후 원래 위치에 정리합니다."],use:"골프 어드레스·스윙·타격 연습",caution:"골프채의 스윙 반경이 크므로 반드시 주변 안전거리를 확보하고, 타깃망 이외의 방향으로 공을 치지 않습니다.",check:"타깃망이 고정되어 있는지, 타석 주변에 사람이 없는지, 골프채와 공의 상태를 확인합니다."}
+};
+
+function render(key){
+  const d = info[key];
+  if(!d) return;
+  const rulesHtml = d.rules.length
+    ? `<div class="rules"><strong>📌 설명</strong>${d.rules.map(x=>`<div>• ${x}</div>`).join("")}</div>`
+    : "";
+  document.getElementById("panel").innerHTML = `
+    <div class="badge">${d.badge}</div>
+    <h2 class="panel-title">${d.title}</h2>
+    <p class="panel-desc">${d.desc}</p>
+    ${rulesHtml}
+    <div class="section"><strong>🎯 용도</strong>${d.use}</div>
+    <div class="section"><strong>⚠️ 사용 시 주의사항</strong>${d.caution}</div>
+    <div class="section"><strong>✅ 사용 전 확인</strong>${d.check}</div>`;
+}
+
+document.querySelectorAll("[data-item]").forEach(el=>{
+  el.addEventListener("click", ()=>render(el.dataset.item));
+});
+
+document.querySelectorAll(".floor-btn").forEach(btn=>{
+  btn.addEventListener("click", ()=>{
+    document.querySelectorAll(".floor-btn").forEach(b=>b.classList.remove("active"));
+    btn.classList.add("active");
+    document.querySelectorAll(".floor").forEach(f=>f.classList.remove("active"));
+    const target = btn.dataset.floor === "gym" ? "gymFloor" : btn.dataset.floor === "basement" ? "basementFloor" : "fitnessFloor";
+    document.getElementById(target).classList.add("active");
+    document.getElementById("panel").innerHTML = `<div class="empty"><div class="emoji">👆</div><strong>시설을 직접 눌러보세요.</strong><br>종목 정보와 안전 안내가 표시됩니다.</div>`;
+  });
+});
+</script>
+</body>
+</html>
